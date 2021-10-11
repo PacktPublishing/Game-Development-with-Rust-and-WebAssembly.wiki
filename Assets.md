@@ -2,4 +2,4 @@ The raw assets for the game project don't fit well into the repository. I think 
 
 Therefore, rather than having them in the repo, I have the assets attached as a zip here.
 
-[Asset Files](walk_the_dog_assets-0.0.3.zip "Zip File of the Assets")
+[Asset Files](walk_the_dog_assets-0.0.4.zip "Zip File of the Assets")
